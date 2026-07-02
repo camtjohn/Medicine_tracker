@@ -1,0 +1,73 @@
+{
+  "baseline_date": "2026-04-18",
+  "medicines": {
+    "Enalapril": {
+      "baseline_on_hand": 8.0,
+      "dose_per_administration": 0.5,
+      "doses_per_day": 2.0,
+      "events": [
+        {
+          "date": "2026-04-18",
+          "quantity": 60.0,
+          "reason": "restock"
+        },
+        {
+          "date": "2026-06-04",
+          "quantity": 30.0,
+          "reason": "restock"
+        }
+      ],
+      "mg_per_pill": 2.5
+    },
+    "Furosemide": {
+      "baseline_on_hand": 38.0,
+      "dose_per_administration": 1.0,
+      "doses_per_day": 2.0,
+      "events": [
+        {
+          "date": "2026-04-18",
+          "quantity": 60.0,
+          "reason": "restock"
+        },
+        {
+          "date": "2026-06-04",
+          "quantity": 120.0,
+          "reason": "restock"
+        }
+      ],
+      "mg_per_pill": 12.5
+    },
+    "Sildenafil": {
+      "baseline_on_hand": 24.0,
+      "dose_per_administration": 0.25,
+      "doses_per_day": 2.0,
+      "events": [
+        {
+          "date": "2026-06-04",
+          "quantity": 30.0,
+          "reason": "restock"
+        }
+      ],
+      "mg_per_pill": 20.0
+    },
+    "Vetmedin": {
+      "baseline_on_hand": 4.5,
+      "dose_per_administration": 0.5,
+      "doses_per_day": 2.0,
+      "events": [
+        {
+          "date": "2026-04-18",
+          "quantity": 50.0,
+          "reason": "restock"
+        },
+        {
+          "date": "2026-06-04",
+          "quantity": 50.0,
+          "reason": "restock"
+        }
+      ],
+      "mg_per_pill": 1.25
+    }
+  },
+  "version": 1
+}
